@@ -1,6 +1,11 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-11",
  "history": [
+  {
+   "notes": "notes/2.1.42.md",
+   "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
+   "version": "2.1.42"
+  },
   {
    "notes": "notes/2.1.41.md",
    "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
@@ -207,11 +212,11 @@
    "version": "1.2.1"
   }
  ],
- "notes": "notes/2.1.41.md",
+ "notes": "notes/2.1.42.md",
  "notes_sha256": "8b8a7ad782744b7bbdee868891d88669648f913377d784be42c6191630433fa1",
- "sha256": "b90b7e67fe6410b7615c26853555a02c2015420e78172129ef7df904df80b21d",
- "signature": "a927488f23f3310d271fcd53a10c3935570bc807b956fec2ab7a3a449fa7e870302e48c601a2058c9077507c3084c4abb6507a3abce5441c8fe23434d1544ebc",
- "size": 14061568,
- "url": "https://github.com/KMC-Workshop2024/KMDrive/releases/download/v2.1.41/KMDrive-2.1.41.exe",
- "version": "2.1.41"
+ "sha256": "c05662529a84a5b9cfcfd585ee8f50ffeae09d80e4f07c36551c603c16b69551",
+ "signature": "603942417befaec05bc5d96b9162c0afec7d11df6a63006dc410ff40cdaa40216cabfef3075d272ad09101f4072f321702558d15b16d146a336def57e9cb4b9d",
+ "size": 14073856,
+ "url": "https://github.com/KMC-Workshop2024/KMDrive/releases/download/v2.1.42/KMDrive-2.1.42.exe",
+ "version": "2.1.42"
 }
